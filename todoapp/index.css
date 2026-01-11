@@ -1,0 +1,91 @@
+body{
+    display:flex;
+    flex-grow:1;
+    flex-direction: column;
+    background-color: #0F828C;
+    flex-wrap:wrap;
+}
+
+.special{
+    display: flex;
+    flex-grow:1;
+    justify-content: center;
+    align-content: center;
+    border-radius: 20px;
+    background-color:#78B9B5 ;
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 50px;
+    padding: 20px;
+    color: whitesmoke
+
+}
+
+.middle{
+    display: flex;
+    flex-grow:1;
+    justify-content: center;
+    align-content: center;
+    border-radius: 20px;
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    flex-direction: column;
+    color:whitesmoke;
+    gap:10px;
+}
+
+.forms{
+    background-color:#065084 ;
+    border-radius: 20px;
+    padding:20px;
+
+}
+
+table{
+    background-color: #03346E;
+    padding:20px;
+    border-radius: 20px;
+
+}
+
+.mainForm{
+    border: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 10px;
+    display:flex;
+    justify-content: center;
+    align-content: center;
+    gap:10px;
+}
+
+button{
+    border: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 10px;
+    color:whitesmoke;
+    background-color: #AD49E1;
+    border-radius: 10px;
+}
+
+button:hover{
+    border: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 10px;
+    color:whitesmoke;
+    background-color: #EB3678;
+    border-radius: 10px;
+
+}
+
+input[type="date"],
+input[type="text"],
+input[type="time"],
+textarea{
+    border-radius: 10px;
+    height: 40px;
+}
+
+tr:not(#header){
+    text-align:center;
+    text-wrap: wrap;
+}
