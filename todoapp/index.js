@@ -1,3 +1,7 @@
+gsap.from('.special',{duration:3,y:'-50%', rotate:360,ease: 'bounce'})
+gsap.from('.middle',{duration:2,y:'-50%', ease: 'bounce'})
+// gsap.from('.special',{duration:1,y:'-50%', ease: 'bounce'})
+
 const btf=document.querySelector(".mainForm")
 const btn=document.querySelector('#first');
 const btd=document.querySelector('#second');
@@ -38,6 +42,12 @@ function createTodoElement(inf) {
         todos = todos.filter(t => `divR${t.name}+${t.date}+${t.time}` !== newDiv.id);
         localStorage.setItem('todos', JSON.stringify(todos));
     })
+
+    newDivBtn.onclick= ()=>{
+        
+        gsap.from('#mainbtn',{duration:1, rotate:360})
+
+    }
 
     newDivContainer.appendChild(newDivBtn)
     newDiv.appendChild(newDivPara);
